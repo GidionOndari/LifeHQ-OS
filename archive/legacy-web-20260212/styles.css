@@ -1,0 +1,38 @@
+:root {
+  --color-primary-sage: #86A789;
+  --color-primary-terracotta: #E27D60;
+  --color-secondary-lavender: #C3B1E1;
+  --color-accent-coral: #FF6B6B;
+  --color-neutral-warmgray: #6B7280;
+  --color-neutral-cream: #FDF8F2;
+  --bg: var(--color-neutral-cream);
+  --fg: #202020;
+  --card: #fff;
+  --primary: var(--color-primary-sage);
+  --radius-lg: 16px;
+  --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --font-heading: Georgia, serif;
+  --font-body: Inter, system-ui, sans-serif;
+}
+[data-theme='dark'] { --bg:#1d1f22; --fg:#f5f5f5; --card:#2a2d31; }
+[data-theme='sepia'] { --bg:#f7f0e1; --fg:#3f3425; --card:#fffaf0; }
+[data-theme='high-contrast'] { --bg:#000; --fg:#fff; --card:#111; --primary:#ff0; }
+[data-palette='terracotta'] { --primary: var(--color-primary-terracotta); }
+*{box-sizing:border-box}
+body { margin:0; background:var(--bg); color:var(--fg); font-family:var(--font-body); }
+#app { display:grid; gap:1rem; grid-template-columns:280px 1fr; grid-template-areas:'top top' 'side main'; padding:1rem; }
+.topbar{grid-area:top;display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.sidebar{grid-area:side;position:sticky;top:1rem;height:fit-content}
+.content{grid-area:main;display:grid;gap:1rem}
+.card{background:var(--card);border-radius:var(--radius-lg);padding:1rem;box-shadow:var(--shadow-soft)}
+button,.import-btn{background:var(--primary);color:white;border:none;padding:.55rem .75rem;border-radius:10px;cursor:pointer}
+input,select,textarea{padding:.5rem;border-radius:8px;border:1px solid #ccc;width:100%;margin:.25rem 0}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid #ddd;padding:.5rem;text-align:left}
+.nav-btn{width:100%;margin:.2rem 0;text-align:left}
+.subtle{color:var(--color-neutral-warmgray);font-size:.9rem}
+#toast{position:fixed;right:1rem;bottom:1rem;background:var(--fg);color:var(--bg);padding:.6rem .9rem;border-radius:8px;display:none}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:.5rem;top:.5rem;background:#000;color:#fff;padding:.5rem;z-index:2}
+.import-btn input{display:none}
+@media (max-width: 900px){#app{grid-template-columns:1fr;grid-template-areas:'top' 'side' 'main'}.sidebar{position:static}}

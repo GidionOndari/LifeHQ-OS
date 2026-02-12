@@ -1,0 +1,1 @@
+export function SpendingSunburst({ data }: { data: Array<{name:string;value:number}> }) { const total = data.reduce((a,b)=>a+b.value,0)||1; return <div aria-label='Spending sunburst'>{data.map((d)=><div key={d.name}>{d.name}: {Math.round((d.value/total)*100)}%</div>)}</div>; }

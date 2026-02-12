@@ -1,0 +1,1 @@
+export function MoodRiver({ data }: { data: number[] }) { return <svg viewBox='0 0 300 100' width='100%' height='120' aria-label='Mood River'>{data.map((v,i)=><circle key={i} cx={20+i*40} cy={100-v*8} r={6} fill='#86A789' />)}</svg>; }

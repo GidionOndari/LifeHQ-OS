@@ -1,0 +1,4 @@
+{
+  "status": "unverified-in-this-environment",
+  "reason": "gh CLI unavailable; could not query GitHub branch protection API"
+}

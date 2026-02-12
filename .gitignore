@@ -1,0 +1,5 @@
+# Legacy web artifacts - DO NOT REINTRODUCE
+/manifest.json
+/sw.js
+/styles.css
+/index-legacy.html

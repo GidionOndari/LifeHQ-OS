@@ -1,0 +1,1 @@
+export function StreakMountain({ values }: { values: number[] }) { return <svg viewBox='0 0 280 100' width='100%'>{values.map((v,i)=><rect key={i} x={i*36} y={100-v*10} width={24} height={v*10} fill='#E27D60' />)}</svg>; }

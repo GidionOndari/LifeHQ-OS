@@ -1,0 +1,9 @@
+{
+  "name": "LifeHQ",
+  "short_name": "LifeHQ",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FDF8F2",
+  "theme_color": "#86A789",
+  "icons": []
+}
